@@ -6,26 +6,26 @@
 class ObsMcp < Formula
   desc "MCP server for controlling OBS Studio via the obs-websocket v5.x protocol"
   homepage "https://github.com/cdavis-code/obs_websocket_workspace"
-  version "5.7.2+2"
+  version "5.7.0+8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/cdavis-code/obs_websocket_workspace/releases/download/v#{version}/obs-mcp-darwin-arm64"
-      sha256 "ba9f406e3158a1c19ae275961847f49aa5ff50f0c38fee90c5858109c7ef601a"
+      sha256 "965fea4113606420e212d0409950a674254c373b9b52a117397f782ce47d3f8e"
     else
       url "https://github.com/cdavis-code/obs_websocket_workspace/releases/download/v#{version}/obs-mcp-darwin-amd64"
-      sha256 "c90bd5925fbd13eab926ff12a75d7c9a2717ac523f6dc34fd0b6160b24ba51a2"
+      sha256 "4dc3f3ba0a04b133edb15138f4a00f79d26205dea0df94009f3139deaf3afd58"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/cdavis-code/obs_websocket_workspace/releases/download/v#{version}/obs-mcp-linux-arm64"
-      sha256 "4fd11c093c8750864dde9f8d7ae9f7edaf2668713f1af4ab4fe6af06e93118fa"
+      sha256 "04d55b74f0e7e63b844d2a524a07227fe32d6f5f5b41af6233e478078dbc490c"
     else
       url "https://github.com/cdavis-code/obs_websocket_workspace/releases/download/v#{version}/obs-mcp-linux-amd64"
-      sha256 "0975b2e7a8fb763a5fc1c3a53f2538172a1c642ff35201aeee537de9bc141c29"
+      sha256 "8c5de8a60ed71b0d74a4b40f416368ac51b1ab1e73e2abcbd8f1b794df592a84"
     end
   end
 
