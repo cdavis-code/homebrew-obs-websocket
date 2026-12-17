@@ -6,16 +6,16 @@
 class ObsCli < Formula
   desc "CLI tool for controlling OBS Studio via the obs-websocket v5.x protocol"
   homepage "https://github.com/cdavis-code/obs_websocket_workspace"
-  version "5.7.0+8"
+  version "5.7.2+3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/cdavis-code/obs_websocket_workspace/releases/download/v#{version}/obs-cli-darwin-arm64"
-      sha256 "4f59a50c18daf890061a1f4a66d8cc721e97d9ab210efd337dc1d8124a34fc11"
+      sha256 "f7d6b59bd22f612b6f2cff41896b21d1680d3164805c69f9e60639f5f88e0c22"
     else
       url "https://github.com/cdavis-code/obs_websocket_workspace/releases/download/v#{version}/obs-cli-darwin-amd64"
-      sha256 "75ef4ea24e12e53d33e062362a8b48061c92ffd0b95079e79c9239862dcbb59d"
+      sha256 "2e8cb278798c121767fe298871abab75c7aa24d138c174f5363bd3fed4985ebb"
     end
   end
 
